@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<meta name="description" content="Campus+ : les informations utiles du campus El Manar, au bon moment et sous la bonne forme.">
+<title>Campus+ · Campus El Manar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="shell" id="shell">
+  <aside class="side ctl" id="demoSide"></aside>
+  <div id="app">
+    <header class="top">
+      <div class="brand">Campus<b>+</b></div>
+      <div class="status" id="status"></div>
+    </header>
+    <main id="view"></main>
+    <nav class="tabs" id="tabs"></nav>
+  </div>
+  <aside class="side ex" id="explainSide"></aside>
+</div>
+
+<button class="fab" id="fab" hidden>🧪 Démo</button>
+<div class="sheet-bg" id="sheetBg" hidden><div class="sheet" id="sheet"></div></div>
+
+<div class="onb" id="onb" hidden><div class="box">
+  <h1>Campus<b>+</b></h1>
+  <p>L'application du campus universitaire El Manar : elle affiche les informations utiles au bon moment, et adapte son écran à ta situation.</p>
+  <div class="row"><span>Langue :</span><select id="onbLang"><option value="fr">Français</option><option value="ar">العربية</option></select></div>
+  <p style="margin:6px 0 0"><b>Choisis ton profil</b></p>
+  <div class="profiles" id="onbProfiles"></div>
+  <label class="row"><input type="checkbox" id="onbDemo" checked> Mode démo (simuler le contexte, idéal pour une présentation)</label>
+  <button class="go" id="onbGo">Commencer</button>
+</div></div>
+
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
